@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F7F5F1;
+  --foreground: #1B2A4A;
+  
+  --color-brand-blue: #1B2A4A;
+  --color-brand-copper: #C6702B;
+  --color-bg-warm: #F7F5F1;
+  --color-bg-card: #FFFFFF;
+  --color-tech-gray: #DCD9D2;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-brand-blue: var(--color-brand-blue);
+  --color-brand-copper: var(--color-brand-copper);
+  --color-bg-warm: var(--color-bg-warm);
+  --color-bg-card: var(--color-bg-card);
+  --color-tech-gray: var(--color-tech-gray);
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-roboto-slab), ui-serif, Georgia, serif;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom Technical Ruled Lines and Patterns */
+.tech-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(27, 42, 74, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(27, 42, 74, 0.03) 1px, transparent 1px);
+}
+
+.tech-dot-grid {
+  background-size: 20px 20px;
+  background-image: radial-gradient(rgba(27, 42, 74, 0.08) 1px, transparent 1px);
+}
+
+.tech-border-corner {
+  position: relative;
+}
+
+.tech-border-corner::before,
+.tech-border-corner::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border: 1px solid var(--color-brand-copper);
+}
+
+.tech-border-corner-tl::before {
+  top: -1px;
+  left: -1px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.tech-border-corner-tr::after {
+  top: -1px;
+  right: -1px;
+  border-left: none;
+  border-bottom: none;
+}
+
+.tech-border-corner-bl::before {
+  bottom: -1px;
+  left: -1px;
+  border-right: none;
+  border-top: none;
+}
+
+.tech-border-corner-br::after {
+  bottom: -1px;
+  right: -1px;
+  border-left: none;
+  border-top: none;
+}
+
+/* Standard typographic styling for rendered MDX */
+.prose {
+  color: var(--foreground);
+  max-width: 65ch;
+  line-height: 1.75;
+}
+
+.prose h1, .prose h2, .prose h3, .prose h4 {
+  font-family: var(--font-roboto-slab), ui-serif, Georgia, serif;
+  color: var(--color-brand-blue);
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.prose h1 { font-size: 2.25rem; }
+.prose h2 { font-size: 1.75rem; border-bottom: 1px solid var(--color-tech-gray); padding-bottom: 0.5rem; }
+.prose h3 { font-size: 1.4rem; }
+
+.prose p {
+  margin-bottom: 1.25rem;
+}
+
+.prose ul, .prose ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+
+.prose ul { list-style-type: disc; }
+.prose ol { list-style-type: decimal; }
+
+.prose li {
+  margin-bottom: 0.5rem;
+}
+
+.prose blockquote {
+  font-family: var(--font-roboto-slab), ui-serif, Georgia, serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  border-left: 4px solid var(--color-brand-copper);
+  padding-left: 1.5rem;
+  margin: 2rem 0;
+  color: #55627A;
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  font-size: 0.95rem;
+}
+
+.prose th, .prose td {
+  border: 1px solid var(--color-tech-gray);
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.prose th {
+  background-color: rgba(27, 42, 74, 0.05);
+  font-family: var(--font-roboto-slab), ui-serif, Georgia, serif;
+  font-weight: 600;
+}
+
+.prose tr:nth-child(even) {
+  background-color: rgba(27, 42, 74, 0.02);
+}

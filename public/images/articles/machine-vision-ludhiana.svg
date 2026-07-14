@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <!-- Deep Steel Blue Background -->
+  <rect width="800" height="450" fill="#1B2A4A" />
+  
+  <!-- Technical Grid -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" />
+      <path d="M 20 0 L 20 40 M 0 20 L 40 20" fill="none" stroke="#ffffff" stroke-opacity="0.02" stroke-width="0.5" />
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#grid)" />
+  
+  <!-- Inner Technical Border -->
+  <rect x="25" y="25" width="750" height="400" fill="none" stroke="#C6702B" stroke-opacity="0.3" stroke-width="1.5" />
+  
+  <!-- Ruled markings and ticks -->
+  <path d="M 25 45 L 775 45 M 25 405 L 775 405" stroke="#C6702B" stroke-opacity="0.15" stroke-width="1" />
+  
+  <!-- Calibration marks -->
+  <circle cx="25" cy="25" r="4" fill="none" stroke="#C6702B" stroke-opacity="0.5" />
+  <circle cx="775" cy="25" r="4" fill="none" stroke="#C6702B" stroke-opacity="0.5" />
+  <circle cx="25" cy="425" r="4" fill="none" stroke="#C6702B" stroke-opacity="0.5" />
+  <circle cx="775" cy="425" r="4" fill="none" stroke="#C6702B" stroke-opacity="0.5" />
+  
+  <!-- Metadata text labels -->
+  <text x="40" y="38" font-family="Courier New, monospace" font-size="11" fill="#C6702B" letter-spacing="2" font-weight="bold">BHARAT MACHINIST // TECHNICAL DIAGRAM</text>
+  <text x="760" y="38" font-family="Courier New, monospace" font-size="11" fill="#ffffff" fill-opacity="0.5" text-anchor="end">SYS_REF: INDUSTRIAL_AUTO // SCALE: 1:12</text>
+  <text x="40" y="420" font-family="Courier New, monospace" font-size="10" fill="#ffffff" fill-opacity="0.4">TOPIC: Steel Billet Line Scan Inspection</text>
+  <text x="760" y="420" font-family="Courier New, monospace" font-size="10" fill="#C6702B" fill-opacity="0.8" text-anchor="end">CONFIDENTIAL // GOVT_IND_RES</text>  <!-- Drawing: Steel bar, line scan camera, lighting, and lasers -->
+  <g transform="translate(400, 220)">
+    <!-- Hot steel bar path -->
+    <rect x="-240" y="80" width="480" height="30" fill="none" stroke="#C6702B" stroke-width="2" />
+    <!-- Radiant glow thermal lines -->
+    <path d="M -220 70 L -210 60 M -180 70 L -170 60 M -140 70 L -130 60 M -100 70 L -90 60 M -60 70 L -50 60" stroke="#C6702B" stroke-opacity="0.4" stroke-width="1" />
+    <text x="0" y="100" font-family="Courier New, monospace" font-size="10" fill="#C6702B" text-anchor="middle" font-weight="bold">HOT ROLLED STEEL BAR (900°C) // TRAVEL DIRECTION --&gt;</text>
+    
+    <!-- Line Scan Camera -->
+    <rect x="-40" y="-120" width="80" height="70" fill="none" stroke="#ffffff" stroke-width="2" />
+    <rect x="-15" y="-50" width="30" height="20" fill="none" stroke="#ffffff" stroke-width="1.5" />
+    <text x="0" y="-85" font-family="Courier New, monospace" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="bold">LINE SCAN</text>
+    <text x="0" y="-72" font-family="Courier New, monospace" font-size="8" fill="#ffffff" fill-opacity="0.6" text-anchor="middle">CAMERA</text>
+    
+    <!-- Lens projection rays (Active inspection zone) -->
+    <polygon points="0,-30 -80,80 80,80" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="3,3" />
+    <line x1="0" y1="-30" x2="-80" y2="80" stroke="#ffffff" stroke-opacity="0.4" />
+    <line x1="0" y1="-30" x2="80" y2="80" stroke="#ffffff" stroke-opacity="0.4" />
+    
+    <!-- Laser line indicators -->
+    <line x1="-3" y1="80" x2="-3" y2="-30" stroke="#ff0000" stroke-opacity="0.8" stroke-width="1.5" />
+    <text x="20" y="25" font-family="Courier New, monospace" font-size="9" fill="#ff0000">Laser Plane</text>
+    
+    <!-- Ring light blue (450nm) -->
+    <path d="M -70 -20 Q 0 -40 70 -20" fill="none" stroke="#0088ff" stroke-width="3" stroke-opacity="0.7" />
+    <text x="0" y="-15" font-family="Courier New, monospace" font-size="9" fill="#0088ff" text-anchor="middle">450nm BLUE RING LIGHT</text>
+    
+    <!-- Highlighted defect on steel -->
+    <ellipse cx="40" cy="95" rx="12" ry="5" fill="none" stroke="#ff0000" stroke-width="1.5" />
+    <text x="60" y="115" font-family="Courier New, monospace" font-size="8" fill="#ff0000">CRACK_DETECTION: ID_284</text>
+  </g>
+</svg>

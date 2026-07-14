@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <!-- Deep Steel Blue Background -->
+  <rect width="800" height="450" fill="#1B2A4A" />
+  
+  <!-- Technical Grid -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" />
+      <path d="M 20 0 L 20 40 M 0 20 L 40 20" fill="none" stroke="#ffffff" stroke-opacity="0.02" stroke-width="0.5" />
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#grid)" />
+  
+  <!-- Inner Technical Border -->
+  <rect x="25" y="25" width="750" height="400" fill="none" stroke="#C6702B" stroke-opacity="0.3" stroke-width="1.5" />
+  
+  <!-- Ruled markings and ticks -->
+  <path d="M 25 45 L 775 45 M 25 405 L 775 405" stroke="#C6702B" stroke-opacity="0.15" stroke-width="1" />
+  
+  <!-- Calibration marks -->
+  <circle cx="25" cy="25" r="4" fill="none" stroke="#C6702B" stroke-opacity="0.5" />
+  <circle cx="775" cy="25" r="4" fill="none" stroke="#C6702B" stroke-opacity="0.5" />
+  <circle cx="25" cy="425" r="4" fill="none" stroke="#C6702B" stroke-opacity="0.5" />
+  <circle cx="775" cy="425" r="4" fill="none" stroke="#C6702B" stroke-opacity="0.5" />
+  
+  <!-- Metadata text labels -->
+  <text x="40" y="38" font-family="Courier New, monospace" font-size="11" fill="#C6702B" letter-spacing="2" font-weight="bold">BHARAT MACHINIST // TECHNICAL DIAGRAM</text>
+  <text x="760" y="38" font-family="Courier New, monospace" font-size="11" fill="#ffffff" fill-opacity="0.5" text-anchor="end">SYS_REF: PCB_ELECTRONICS // SCALE: 1:12</text>
+  <text x="40" y="420" font-family="Courier New, monospace" font-size="10" fill="#ffffff" fill-opacity="0.4">TOPIC: SMT Alignment Vision Calibration</text>
+  <text x="760" y="420" font-family="Courier New, monospace" font-size="10" fill="#C6702B" fill-opacity="0.8" text-anchor="end">CONFIDENTIAL // GOVT_IND_RES</text>  <!-- Drawing: PCB substrate + microchip + camera alignment rays -->
+  <g transform="translate(400, 220)">
+    <!-- PCB Base board -->
+    <path d="M -220 100 L -60 40 L 220 40 L 60 100 Z" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.6" />
+    
+    <!-- Copper Solder Pads -->
+    <g transform="translate(-40, 65)">
+      <rect x="-60" y="-10" width="30" height="15" fill="none" stroke="#C6702B" stroke-width="1.5" />
+      <rect x="30" y="-10" width="30" height="15" fill="none" stroke="#C6702B" stroke-width="1.5" />
+      <rect x="-60" y="15" width="30" height="15" fill="none" stroke="#C6702B" stroke-width="1.5" />
+      <rect x="30" y="15" width="30" height="15" fill="none" stroke="#C6702B" stroke-width="1.5" />
+    </g>
+    
+    <!-- Floating microchip held by vacuum nozzle -->
+    <g transform="translate(0, -60)">
+      <!-- Vacuum nozzle shaft -->
+      <rect x="-8" y="-100" width="16" height="80" fill="none" stroke="#ffffff" stroke-width="1.5" />
+      <!-- Nozzle suction cup -->
+      <path d="M -16 -20 L -8 -20 L -8 -15 L 8 -15 L 8 -20 L 16 -20 L 22 0 L -22 0 Z" fill="none" stroke="#ffffff" stroke-width="1.5" />
+      <!-- Microchip (SOIC) -->
+      <rect x="-50" y="0" width="100" height="30" fill="none" stroke="#C6702B" stroke-width="2" />
+      <!-- IC pins -->
+      <path d="M -45 30 L -45 38 L -50 42 M -25 30 L -25 38 L -30 42 M -5 30 L -5 38 L -10 42 M 15 30 L 15 38 L 10 42 M 35 30 L 35 38 L 30 42" stroke="#ffffff" stroke-width="1.5" />
+    </g>
+    
+    <!-- Alignment scan lasers -->
+    <line x1="-90" y1="-20" x2="-50" y2="40" stroke="#C6702B" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="2,2" />
+    <line x1="90" y1="-20" x2="50" y2="40" stroke="#C6702B" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="2,2" />
+    
+    <!-- Vision target reticle -->
+    <circle cx="0" cy="-45" r="70" fill="none" stroke="#C6702B" stroke-opacity="0.5" stroke-dasharray="5,5" />
+    <line x1="-80" y1="-45" x2="80" y2="-45" stroke="#C6702B" stroke-opacity="0.3" />
+    <line x1="0" y1="-125" x2="0" y2="35" stroke="#C6702B" stroke-opacity="0.3" />
+    
+    <!-- On-screen feedback overlay -->
+    <text x="-150" y="-120" font-family="Courier New, monospace" font-size="10" fill="#ffffff" fill-opacity="0.8">ALIGN_CALC:</text>
+    <text x="-150" y="-105" font-family="Courier New, monospace" font-size="10" fill="#C6702B">dX = -0.012 mm</text>
+    <text x="-150" y="-90" font-family="Courier New, monospace" font-size="10" fill="#C6702B">dY = +0.007 mm</text>
+    <text x="-150" y="-75" font-family="Courier New, monospace" font-size="10" fill="#C6702B">dTheta = +0.04 deg</text>
+    <text x="-150" y="-60" font-family="Courier New, monospace" font-size="10" fill="#00ff00" font-weight="bold">STATUS: OK</text>
+  </g>
+</svg>

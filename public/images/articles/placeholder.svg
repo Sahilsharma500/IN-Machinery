@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="100%" height="100%">
+  <circle cx="75" cy="75" r="72" fill="#F7F5F1" stroke="#1B2A4A" stroke-width="2" />
+  <circle cx="75" cy="75" r="65" fill="#1B2A4A" />
+  <text x="75" y="87" font-family="Courier New, monospace" font-size="34" fill="#F7F5F1" text-anchor="middle" font-weight="bold">BM</text>
+</svg>
